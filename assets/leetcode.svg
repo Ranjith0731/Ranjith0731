@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-label="LeetCode: 253 problems solved, 95 easy, 144 medium, 14 hard" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
+<style>.b{transform-box:fill-box;transform-origin:left;animation:b 1.6s cubic-bezier(.2,.8,.2,1) both}@keyframes b{from{transform:scaleX(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="900" height="250" rx="18" fill="#0f1a44"/>
+<text x="44" y="60" font-size="18" font-weight="600" fill="#c9d3ff">LeetCode  /  Ranjith26</text>
+<text x="40" y="152" font-size="96" font-weight="800" fill="#fff" letter-spacing="-3">253</text>
+<text x="44" y="188" font-size="20" font-weight="600" fill="#ffb627">problems solved</text>
+<text x="44" y="218" font-size="14" font-weight="400" fill="#c9d3ff">As of December 2026</text>
+<text x="330" y="89" font-size="17" font-weight="600" fill="#fff">Easy</text>
+<rect x="410" y="76" width="200" height="16" rx="8" fill="#ffffff1c"/><rect class="b" style="animation-delay:0s" x="410" y="76" width="132" height="16" rx="8" fill="#8397ff"/>
+<text x="626" y="90" font-size="17" font-weight="700" fill="#fff">95</text>
+<text x="330" y="131" font-size="17" font-weight="600" fill="#fff">Medium</text>
+<rect x="410" y="118" width="200" height="16" rx="8" fill="#ffffff1c"/><rect class="b" style="animation-delay:0.25s" x="410" y="118" width="200" height="16" rx="8" fill="#ffb627"/>
+<text x="626" y="132" font-size="17" font-weight="700" fill="#fff">144</text>
+<text x="330" y="173" font-size="17" font-weight="600" fill="#fff">Hard</text>
+<rect x="410" y="160" width="200" height="16" rx="8" fill="#ffffff1c"/><rect class="b" style="animation-delay:0.5s" x="410" y="160" width="19" height="16" rx="8" fill="#ff6b5e"/>
+<text x="626" y="174" font-size="17" font-weight="700" fill="#fff">14</text>
+<path d="M680 48V206" stroke="#ffffff26" stroke-width="1.5"/>
+<text x="706" y="74" font-size="27" font-weight="800" fill="#ffb627">240</text>
+<text x="706" y="94" font-size="14" font-weight="400" fill="#c9d3ff">solved in Java</text>
+<text x="706" y="130" font-size="27" font-weight="800" fill="#ffb627">55 days</text>
+<text x="706" y="150" font-size="14" font-weight="400" fill="#c9d3ff">longest streak</text>
+<text x="706" y="186" font-size="27" font-weight="800" fill="#ffb627">100 Days</text>
+<text x="706" y="206" font-size="14" font-weight="400" fill="#c9d3ff">badge, 2025</text>
+</svg>
