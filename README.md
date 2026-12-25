@@ -4,7 +4,19 @@ I am a full-stack software engineer at WebMD in Mumbai, where I build and mainta
 
 My background combines engineering, teaching and leadership. I have trained 1,000+ students in Java backend development, data structures and system design, founded the career platform [Teklozy](https://www.teklozy.in), and built a student coding community of 10,000+ members. I also hold an MBA in Project Management.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ranjithkumar36-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ranjithkumar36) [![Teklozy](https://img.shields.io/badge/Teklozy-teklozy.in-ffb627?style=for-the-badge)](https://www.teklozy.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ranjithkumar36-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ranjithkumar36) [![Teklozy](https://img.shields.io/badge/Teklozy-teklozy.in-ffb627?style=for-the-badge)](https://www.teklozy.in) [![LeetCode](https://img.shields.io/badge/LeetCode-Ranjith26-1f3df0?style=for-the-badge)](https://leetcode.com/u/Ranjith26/)
+
+## Core strengths
+
+| Area | What I bring |
+| :-- | :-- |
+| **System design** | Layered services, REST APIs, data modelling and role-based security. I also taught system design as a technical trainer. |
+| **Data structures and algorithms** | 253 LeetCode problems solved, 158 of them medium or hard, mostly in Java |
+| **Full-stack development** | React and TypeScript interfaces, .NET, Node.js and Spring Boot APIs, SQL databases |
+
+## Problem solving
+
+<a href="https://leetcode.com/u/Ranjith26/"><img src="./assets/leetcode.svg" width="100%" alt="LeetCode profile Ranjith26: 253 problems solved as of December 2026. 95 easy, 144 medium, 14 hard. 240 in Java, 55-day longest streak, 100 Days Badge 2025."></a>
 
 ## Projects
 
