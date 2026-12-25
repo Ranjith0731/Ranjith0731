@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" role="img" aria-label="Ranjith Kumar, Software Engineer at WebMD">
+<rect width="900" height="260" rx="14" fill="#0c1a2a"/>
+<text x="48" y="112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="54" font-weight="700" fill="#ffffff" letter-spacing="-1">Ranjith Kumar</text>
+<text x="50" y="152" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" fill="#c9d8e8">Software Engineer at WebMD</text>
+<text x="50" y="186" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#8fa9c4">Full-stack web applications, from UI to database</text>
+<rect x="610" y="33" width="250" height="50" rx="8" fill="#14263b" stroke="#35506e"/>
+<text x="626" y="54" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eef4fa">Interface</text>
+<text x="626" y="72" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fa9c4">React, TypeScript</text>
+<path d="M735 83v22" stroke="#f2b84b" stroke-width="2"/>
+<circle cx="735" cy="94" r="3.5" fill="#f2b84b"/>
+<rect x="610" y="105" width="250" height="50" rx="8" fill="#14263b" stroke="#35506e"/>
+<text x="626" y="126" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eef4fa">API</text>
+<text x="626" y="144" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fa9c4">.NET, Node.js, Spring Boot</text>
+<path d="M735 155v22" stroke="#f2b84b" stroke-width="2"/>
+<circle cx="735" cy="166" r="3.5" fill="#f2b84b"/>
+<rect x="610" y="177" width="250" height="50" rx="8" fill="#14263b" stroke="#35506e"/>
+<text x="626" y="198" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eef4fa">Data</text>
+<text x="626" y="216" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fa9c4">PostgreSQL, MySQL</text>
+</svg>
