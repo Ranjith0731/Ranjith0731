@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" role="img" aria-label="SwiggyClone: Food delivery backend: menus, carts, orders and payments, with JWT login and roles" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
+<style>.m{animation:m 5s ease-in-out infinite}@keyframes m{from{transform:translateX(0)}to{transform:translateX(336px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="400" height="250" rx="16" fill="#0f1a44"/>
+<path d="M24 74H376" stroke="#ffffff40" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/><circle cx="32" cy="74" r="8" fill="#5b74ff"/><text x="24" y="48" font-size="14" font-weight="600" fill="#c9d3ff" text-anchor="start">Cart</text>
+<circle cx="144" cy="74" r="8" fill="#5b74ff"/><text x="144" y="48" font-size="14" font-weight="600" fill="#c9d3ff" text-anchor="middle">Order</text>
+<circle cx="256" cy="74" r="8" fill="#5b74ff"/><text x="256" y="48" font-size="14" font-weight="600" fill="#c9d3ff" text-anchor="middle">Payment</text>
+<circle cx="368" cy="74" r="8" fill="#5b74ff"/><text x="376" y="48" font-size="14" font-weight="600" fill="#c9d3ff" text-anchor="end">Delivered</text>
+<circle class="m" cx="32" cy="74" r="6" fill="#ffb627"/>
+<text x="24" y="152" font-size="25" font-weight="700" fill="#fff">SwiggyClone</text>
+<text x="24" y="178" font-size="15.5" font-weight="400" fill="#c9d3ff">Food delivery backend: menus, carts, orders</text>
+<text x="24" y="198" font-size="15.5" font-weight="400" fill="#c9d3ff">and payments, with JWT login and roles</text>
+<text x="24" y="228" font-size="14.5" font-weight="600" fill="#ffb627">Java 17, Spring Boot, MySQL</text>
+</svg>
