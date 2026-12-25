@@ -1,10 +1,8 @@
 <img src="./assets/banner.svg" alt="Ranjith Kumar. Software Engineer at WebMD, founder of Teklozy, trained 1,000+ students." width="100%">
 
-**Now:** I build and maintain healthcare web applications at WebMD in Mumbai, from React and TypeScript interfaces to .NET and Node.js APIs on PostgreSQL.
+I am a full-stack software engineer at WebMD in Mumbai, where I build and maintain healthcare web applications using React, TypeScript, .NET, Node.js and PostgreSQL.
 
-**Before:** I trained 1,000+ students in Java backend development, data structures and system design, and started a coding community that grew to 10,000+ members.
-
-**Also:** I founded [Teklozy](https://www.teklozy.in), a career platform for students, and hold an MBA in Project Management.
+My background combines engineering, teaching and leadership. I have trained 1,000+ students in Java backend development, data structures and system design, founded the career platform [Teklozy](https://www.teklozy.in), and built a student coding community of 10,000+ members. I also hold an MBA in Project Management.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ranjithkumar36-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ranjithkumar36) [![Teklozy](https://img.shields.io/badge/Teklozy-teklozy.in-ffb627?style=for-the-badge)](https://www.teklozy.in)
 
