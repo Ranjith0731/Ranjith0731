@@ -1,34 +1,30 @@
-<img src="./assets/banner.svg" alt="Ranjith Kumar, Software Engineer at WebMD" width="100%">
+<img src="./assets/banner.svg" alt="Ranjith Kumar. Software Engineer at WebMD, founder of Teklozy, trained 1,000+ students." width="100%">
 
-I build and maintain healthcare web applications at WebMD in Mumbai, using React and TypeScript with .NET, Node.js and PostgreSQL. Before that I spent over two years as a technical trainer, teaching 1,000+ students Java backend development, data structures and system design.
+**Now:** I build and maintain healthcare web applications at WebMD in Mumbai, from React and TypeScript interfaces to .NET and Node.js APIs on PostgreSQL.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ranjithkumar36-0A66C2?style=flat-square)](https://www.linkedin.com/in/ranjithkumar36)
+**Before:** I trained 1,000+ students in Java backend development, data structures and system design, and started a coding community that grew to 10,000+ members.
 
-## Tech stack
+**Also:** I founded [Teklozy](https://www.teklozy.in), a career platform for students, and hold an MBA in Project Management.
 
-**Frontend**
-
-![React](https://img.shields.io/badge/React-0c1a2a?style=for-the-badge&logo=react&logoColor=f2b84b) ![TypeScript](https://img.shields.io/badge/TypeScript-0c1a2a?style=for-the-badge&logo=typescript&logoColor=f2b84b)
-
-**Backend**
-
-![.NET](https://img.shields.io/badge/.NET-0c1a2a?style=for-the-badge&logo=dotnet&logoColor=f2b84b) ![Node.js](https://img.shields.io/badge/Node.js-0c1a2a?style=for-the-badge&logo=nodedotjs&logoColor=f2b84b) ![Java](https://img.shields.io/badge/Java-0c1a2a?style=for-the-badge&logo=openjdk&logoColor=f2b84b) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-0c1a2a?style=for-the-badge&logo=springboot&logoColor=f2b84b)
-
-**Data**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0c1a2a?style=for-the-badge&logo=postgresql&logoColor=f2b84b) ![MySQL](https://img.shields.io/badge/MySQL-0c1a2a?style=for-the-badge&logo=mysql&logoColor=f2b84b) ![MongoDB](https://img.shields.io/badge/MongoDB-0c1a2a?style=for-the-badge&logo=mongodb&logoColor=f2b84b)
-
-**Also used**
-
-![Python](https://img.shields.io/badge/Python-0c1a2a?style=for-the-badge&logo=python&logoColor=f2b84b) ![PySpark](https://img.shields.io/badge/PySpark-0c1a2a?style=for-the-badge&logo=apachespark&logoColor=f2b84b) ![Airflow](https://img.shields.io/badge/Airflow-0c1a2a?style=for-the-badge&logo=apacheairflow&logoColor=f2b84b) ![Docker](https://img.shields.io/badge/Docker-0c1a2a?style=for-the-badge&logo=docker&logoColor=f2b84b)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ranjithkumar36-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ranjithkumar36) [![Teklozy](https://img.shields.io/badge/Teklozy-teklozy.in-ffb627?style=for-the-badge)](https://www.teklozy.in)
 
 ## Projects
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [**SwiggyClone**](https://github.com/Ranjith0731/SwiggyClone) | Food delivery backend covering restaurants, menus, carts, orders and payments, with JWT login and separate user and admin roles | Java 17, Spring Boot, Spring Security, MySQL |
-| [**Job**](https://github.com/Ranjith0731/Job) | Job portal backend with listings, applications, file uploads and a social feed with likes and comments | Java 17, Spring Boot, MySQL, Docker |
-| [**YouTube analysis**](https://github.com/Ranjith0731/youtube-analysis-project) | Learning project: a data pipeline that cleans YouTube trending data and prepares it for reporting | Python, PySpark, AWS Lambda, Glue, S3 |
+<p>
+<a href="https://www.teklozy.in"><img src="./assets/teklozy.svg" width="400" alt="Teklozy: career platform that takes students from choosing a path to placement in ten stages"></a>
+<a href="https://github.com/Ranjith0731/SwiggyClone"><img src="./assets/swiggyclone.svg" width="400" alt="SwiggyClone: food delivery backend with menus, carts, orders, payments and JWT login. Java 17, Spring Boot, MySQL"></a>
+<a href="https://github.com/Ranjith0731/Job"><img src="./assets/job.svg" width="400" alt="Job portal backend: listings, applications, file uploads and a social feed. Java 17, Spring Boot, MySQL, Docker"></a>
+<a href="https://github.com/Ranjith0731/youtube-analysis-project"><img src="./assets/youtube.svg" width="400" alt="YouTube analysis: learning project that cleans trending-video data. PySpark, AWS Lambda, Glue, S3"></a>
+</p>
+
+## Tech stack
+
+| Area | Tools |
+| :-- | :-- |
+| **Frontend** | ![React](https://img.shields.io/badge/React-1f3df0?style=for-the-badge&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-1f3df0?style=for-the-badge&logo=typescript&logoColor=white) |
+| **Backend** | ![.NET](https://img.shields.io/badge/.NET-1f3df0?style=for-the-badge&logo=dotnet&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-1f3df0?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Java](https://img.shields.io/badge/Java-1f3df0?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1f3df0?style=for-the-badge&logo=springboot&logoColor=white) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1f3df0?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-1f3df0?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-1f3df0?style=for-the-badge&logo=mongodb&logoColor=white) |
+| **Also used** | ![Python](https://img.shields.io/badge/Python-1f3df0?style=for-the-badge&logo=python&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-1f3df0?style=for-the-badge&logo=apachespark&logoColor=white) ![Airflow](https://img.shields.io/badge/Airflow-1f3df0?style=for-the-badge&logo=apacheairflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1f3df0?style=for-the-badge&logo=docker&logoColor=white) |
 
 ## Experience
 
@@ -37,8 +33,8 @@ I build and maintain healthcare web applications at WebMD in Mumbai, using React
 | **Software Engineer** | WebMD | Feb&nbsp;2026&nbsp;–&nbsp;Present |
 | **Technical Consultant** (apprenticeship) | Adobe | Dec&nbsp;2025&nbsp;–&nbsp;Feb&nbsp;2026 |
 | **Technical Trainer** | Freelance | Jun&nbsp;2023&nbsp;–&nbsp;Nov&nbsp;2025 |
-| **Founder and CEO** | Teklozy | Oct&nbsp;2023&nbsp;–&nbsp;May&nbsp;2024 |
-| **Founder and Lead Organizer** | CODINGCLUB, a student community that grew to 10,000+ members | Jun&nbsp;2022&nbsp;–&nbsp;May&nbsp;2024 |
+| **Founder and CEO** | [Teklozy](https://www.teklozy.in) | Oct&nbsp;2023&nbsp;–&nbsp;May&nbsp;2024 |
+| **Founder and Lead Organizer** | CODINGCLUB | Jun&nbsp;2022&nbsp;–&nbsp;May&nbsp;2024 |
 
 ## Education
 
